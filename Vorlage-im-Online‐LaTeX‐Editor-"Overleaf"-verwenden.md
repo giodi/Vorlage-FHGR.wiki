@@ -12,4 +12,14 @@
 | Schritt | Beschreibung | Bild |
 | ------- | ------------ | ---- |
 | 1       | Auf die Schaltfläche **"Menu"** klicken.                                                                                                                                               | ![Screenshot Schaltfläche Menu](https://github.com/giodi/Vorlage-FHGR/assets/7964115/2578cd3a-7d0c-45fa-939b-a6c20a3e442f)|
-| 2       | In der Sidebar prüfen, dass im Abschnitt **"Settings"** die folgende Einstellungen vorgenommen sind: Compiler (LuaLaTeX), TeX Live Version (2023), Main document (main.tex).|![Screenshot Abschnitt "Settings".](https://github.com/giodi/Vorlage-FHGR/assets/7964115/7707b747-a49c-457a-952f-555e94148aef)|
+| 2       | In der Sidebar prüfen, dass im Abschnitt **"Settings"** die folgenden Einstellungen vorgenommen sind: Compiler (LuaLaTeX), TeX Live Version (2023), Main document (main.tex).|![Screenshot Abschnitt "Settings".](https://github.com/giodi/Vorlage-FHGR/assets/7964115/7707b747-a49c-457a-952f-555e94148aef)|
+
+## Schreibarbeit beginnen
+Nun kann mit der Schreibarbeit begonnen werden. Wenn eine neue Datei erstellt wird, kann diese in der `main.tex` Datei bei den folgenden Zeilen ergänzt werden:
+
+```latex
+% Start Textteil
+\include{content/02_textteil/einleitung}
+\include{content/02_textteil/kapitel1}
+% Ende Textteil
+```
