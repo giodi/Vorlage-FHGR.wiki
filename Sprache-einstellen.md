@@ -1,6 +1,6 @@
 Wenn die Arbeit nicht in der deutschen Sprache verfasst wird, müssen einige Dateien angepasst werden, damit die Silbentrennung etc. funktioniert. Das folgende Beispiel zeigt Anpassungen, um die Dokumentsprache auf Englisch zu ändern.
 
-## In `preamble.tex
+## In preamble.tex
 ```latex
 \usepackage[english, nswissgerman]{babel}
 ```
@@ -43,7 +43,7 @@ zu
 }%
 ```
 
-## In `main.tex<`!-- omit in toc -->
+## In main.tex
 ```latex
 \renewcommand{\contentsname}{Inhaltsverzeichnis}
 \renewcommand{\listfigurename}{Abbildungsverzeichnis}
@@ -52,7 +52,7 @@ zu
 ```
 löschen.
 
-## In `metadata.tex<`!-- omit in toc -->
+## In metadata.tex
 ```latex
 \newcommand{\sprache}{de}
 ```
@@ -61,7 +61,7 @@ zu
 \newcommand{\sprache}{en}
 ```
 
-## Im Overleaf <!-- omit in toc -->
+## In Overleaf
 
 | Schritt | Beschreibung                   | Bild                                                                                            |
 | ------- | ------------------------------ | ----------------------------------------------------------------------------------------------- |
