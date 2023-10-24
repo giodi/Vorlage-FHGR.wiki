@@ -8,7 +8,7 @@
 | 4       | In der Sidebar auf die Schaltfläche **"Copy Project"** klicken.                                                                                                                   |![overleaf-copy-project](https://github.com/giodi/Vorlage-FHGR/assets/7964115/ed747bba-bcaa-4720-83fe-6757fbe2b1c0)|
 | 5       | Im Textfeld **"New Name"** eine gewünschte Bezeichnung eingeben und anschliessend mit Klicken auf die Schaltfläche **"Copy"** bestätigen. Nach einer kurzen Weile lädt das Projekt und es kann mit dem Schreiben begonnen werden.                                                |![overleaf-copy-project-dialog](https://github.com/giodi/Vorlage-FHGR/assets/7964115/337dd8bf-89ba-4d51-81a4-7253f9782f80)|
 
-## Einstellungen prüfen
+## Einstellungen überprüfen
 | Schritt | Beschreibung | Bild |
 | ------- | ------------ | ---- |
 | 1       | Auf die Schaltfläche **"Menu"** klicken.                                                                                                                                               | ![Screenshot Schaltfläche Menu](https://github.com/giodi/Vorlage-FHGR/assets/7964115/2578cd3a-7d0c-45fa-939b-a6c20a3e442f)|
