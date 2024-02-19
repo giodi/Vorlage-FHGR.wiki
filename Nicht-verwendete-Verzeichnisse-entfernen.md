@@ -37,4 +37,5 @@ Soll ein Verzeichnis (z. B. Abbildungsverzeichnis, Tabellenverzeichnis, Abkürzu
 % \phantomsection
 % \addcontentsline{toc}{chapter}{\lstlistlistingname}
 % \lstlistoflistings
+% \newpage
 ```
