@@ -6,7 +6,6 @@ Soll ein Verzeichnis (z. B. Abbildungsverzeichnis, Tabellenverzeichnis, Abkürzu
 % \cleardoublepage
 % \phantomsection
 % \addcontentsline{toc}{chapter}{\listfigurename}
-  \pagenumbering{arabic} % Begin arabic pagenumbering % Diese Zeile nicht auskommentieren!
 % \listoffigures
 ```
 
